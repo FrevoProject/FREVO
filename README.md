@@ -1,3 +1,9 @@
+**This repository is no longer maintained.**
+
+For current development of FREVO, go to: https://github.com/smartgrids-aau/Frevo
+
+
+
 # FREVO
 
 FREVO is an open-source framework developed in Java to help engineers and scientists in evolutionary design or optimization tasks.
